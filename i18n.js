@@ -146,7 +146,7 @@
         stat2: 'componentes en ocho productos; 35% menos tiempo de diseño de nuevas pantallas',
         stat3: 'tickets de soporte relacionados con UX',
         item1: {
-          period: 'Feb 2024 — Presente',
+          period: 'Feb 2024 — Oct 2026',
           role: 'Senior UX/UI Designer',
           company: 'Accenture — Buenos Aires, Argentina',
           desc: 'Diseño experiencias iTV para DIRECTV y SKY en distintas plataformas; mantengo un design system de más de 120 componentes usado en ocho productos, que redujo cerca de 35% el tiempo de diseño.'
@@ -352,7 +352,7 @@
         stat2: 'components across eight products; 35% less time to design new screens',
         stat3: 'UX-related support tickets',
         item1: {
-          period: 'Feb 2024 — Present',
+          period: 'Feb 2024 — Oct 2026',
           role: 'Senior UX/UI Designer',
           company: 'Accenture — Buenos Aires, Argentina',
           desc: 'I design iTV experiences for DIRECTV and SKY across platforms, and maintain a design system of 120+ components used across eight products, reducing new-screen design time by about 35%.'
