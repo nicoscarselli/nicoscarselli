@@ -474,7 +474,8 @@
       font-family: 'IBM Plex Mono', monospace;
       font-size: 13px;
       text-transform: uppercase;
-      letter-spacing: 0
+      letter-spacing: 0;
+      color: var(--soft)
     }
 
     .ptitle {
@@ -515,59 +516,13 @@
       color: var(--ink)
     }
 
-    .meta {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 12px;
-      padding: 16px 0;
-      border-top: 1px solid var(--line2);
-      border-bottom: 1px solid var(--line2);
-      font-family: 'IBM Plex Mono', monospace;
-      margin: 16px 0
-    }
-
-    .meta div {
-      min-width: 0
-    }
-
-    .meta dt {
-      margin-bottom: 4px;
-      color: var(--muted);
-      font-family: 'IBM Plex Mono', monospace;
-      font-size: 13px;
-      text-transform: uppercase
-    }
-
-    .meta dd {
-      color: var(--ink);
-      font-size: 13px;
-      line-height: 1.45;
-      overflow-wrap: anywhere
-    }
-
     .project-summary {
       max-width: 58ch;
       margin-bottom: 16px
     }
 
-    .case-details {
-      margin-bottom: 16px
-    }
-
-    .case-details summary {
-      min-height: 44px;
-      width: fit-content;
-      display: flex;
-      align-items: center;
-      color: var(--ink);
-      cursor: pointer;
-      text-decoration: underline;
-      text-decoration-thickness: 1px;
-      text-underline-offset: 4px
-    }
-
-    .case-details[open] .facts {
-      padding-top: 16px
+    .project a.link[data-i18n="projects.viewFullProject"] {
+      font-weight: 700
     }
 
     .visual {
@@ -716,7 +671,8 @@
       font-family: 'IBM Plex Mono', monospace;
       font-size: 13px;
       text-transform: uppercase;
-      letter-spacing: 0
+      letter-spacing: 0;
+      color: var(--soft)
     }
 
     .audit {
@@ -771,11 +727,6 @@
       background: var(--white);
       color: var(--carbon);
       border-color: var(--white)
-    }
-
-    .audit small {
-      margin-left: 20px;
-      color: rgba(255, 255, 255, .6)
     }
 
     .process {
@@ -839,7 +790,7 @@
       line-height: 1.12;
       color: var(--ink);
       font-weight: 700;
-      max-width: 16ch;
+      max-width: 26ch;
       margin-bottom: 24px;
       text-transform: none
     }
@@ -895,7 +846,8 @@
 
     .period {
       font-family: 'IBM Plex Mono', monospace;
-      font-size: 13px
+      font-size: 13px;
+      color: var(--soft)
     }
 
     .exp h3 {
@@ -944,24 +896,6 @@
       font-weight: 700
     }
 
-    .contact-column h2 {
-      font-size: 32px;
-      line-height: 1.15;
-      max-width: 20ch
-    }
-
-    .contact-intro {
-      max-width: 48ch;
-      margin: 0 0 12px;
-      color: var(--ink);
-      font-size: 16px
-    }
-
-    .contact-note {
-      margin-bottom: 12px;
-      font-size: 13px
-    }
-
     .email {
       display: inline-flex;
       align-items: center;
@@ -970,10 +904,6 @@
       color: var(--ink);
       text-decoration: none;
       border-bottom: 1px solid currentColor
-    }
-
-    .contact .btn {
-      margin-top: 24px
     }
 
     .info {
@@ -1319,21 +1249,6 @@
         margin: -16px 0 20px
       }
 
-      .meta {
-        grid-template-columns: 1fr;
-        gap: 8px
-      }
-
-      .meta div {
-        display: grid;
-        grid-template-columns: 84px minmax(0, 1fr);
-        gap: 8px
-      }
-
-      .meta dt {
-        margin-bottom: 0
-      }
-
       .services {
         grid-template-columns: 1fr
       }
@@ -1375,11 +1290,6 @@
 
       .email {
         font-size: 20px
-      }
-
-      .audit small {
-        display: block;
-        margin: 16px 0 0
       }
 
       .visual:after {
